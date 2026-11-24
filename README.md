@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/Janani-Balasubramanian/portfolio">Portfolio</a> ·
+  <a href="https://janani-balasubramanian.github.io/portfolio/">Portfolio</a> ·
   <a href="https://www.linkedin.com/in/janani-balasubraminan-81679b32b">LinkedIn</a> ·
   <a href="mailto:jananibalasubraminan@gmail.com">Email</a>
 </p>
@@ -54,4 +54,3 @@ At **India Space Academy** in June–July 2025, I analyzed mid-infrared spectral
 
 **Let's build something useful.** I'm open to data analytics internships and thoughtful project collaborations.
 
-Open http://localhost:4173 in your browser. You can also open index.html directly. Google Fonts requires an internet connection; fallback fonts are provided.
