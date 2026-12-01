@@ -4,7 +4,7 @@
 
 # <samp>Janani B.</samp>
 
-<img align="right" src="assets/janani-portrait.jpeg" width="180" alt="Janani B in a white shirt" />
+<img align="right" src="assets/janani-half-portrait.png" width="180" alt="Upper-body portrait of Janani B on a dark background" />
 
 <samp>Data analytics &amp; software · CSBS student</samp>
 
