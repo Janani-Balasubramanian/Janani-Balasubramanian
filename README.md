@@ -2,9 +2,9 @@
 
 ---
 
-<img align="right" src="https://avatars.githubusercontent.com/u/186373380?v=4" width="180" alt="Janani B in a white shirt" />
-
 # <samp>Janani B.</samp>
+
+<img align="right" src="https://avatars.githubusercontent.com/u/186373380?v=4" width="180" alt="Janani B in a white shirt" />
 
 <samp>Data analytics &amp; software · CSBS student</samp>
 
